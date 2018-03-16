@@ -6,5 +6,9 @@ __Data fetching service__: Fetches data from mongo DB and sends the response to 
 ------
 __Data pushing service__: Calls various APIs of CoinBase, Binance, Kraken etc. and populates the date in the mongo database.
 ------
+
+## Kafka Consumer common issues that can occur.
+
 #SexySharma 
 #JaiBalayya
+#warasshtmanager
